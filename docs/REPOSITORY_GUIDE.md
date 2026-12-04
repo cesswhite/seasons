@@ -56,3 +56,7 @@ No application-specific environment variables are referenced by the current sour
 - **How does choosing Winter change the route and color?** Follow `goToAndChangePrimaryColor` in `components/App/Seasons.vue`, then `pages/seasons/winter.vue` and `layouts/preview.vue`.
 - **How does the Spring work preview respond to hover?** Trace `components/Spring/WorkList.vue`, `Container.vue` and `Preview.vue`; identify emitted events and selected props.
 - **Where does a preview's canonical and share image come from?** Follow `PAGES` and `useSeasonsSeo` in `composables/useSeasonsSeo.ts`, then compare `public/sitemap.xml`.
+
+## Visit analytics
+
+Production visit measurement uses Cloudflare Web Analytics. See [analytics.md](analytics.md) for the property, hostname filtering, environment override, and verification.
